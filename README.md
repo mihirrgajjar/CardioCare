@@ -1,7 +1,7 @@
 <div align="center">
   <img src="favicon.png" alt="CardioCare Logo" width="120" height="120">
   
-  # CardioCare AI
+  # CardioCare
   ### **Precision Heart Disease Risk Assessment Powered by Machine Learning**
 
   [![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)](https://www.python.org/downloads/)
@@ -101,7 +101,7 @@ The AI model evaluates the following clinical features:
 
 ## ⚠️ Medical Disclaimer
 
-**CardioCare AI is for educational and research purposes only.** This tool is NOT a substitute for professional medical advice, diagnosis, or treatment. Always seek the advice of your physician or other qualified health provider with any questions you may have regarding a medical condition.
+**CardioCare is for educational and research purposes only.** This tool is NOT a substitute for professional medical advice, diagnosis, or treatment. Always seek the advice of your physician or other qualified health provider with any questions you may have regarding a medical condition.
 
 ---
 
